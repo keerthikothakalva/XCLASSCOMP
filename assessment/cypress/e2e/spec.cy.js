@@ -1,6 +1,6 @@
 describe("Counter App", () => {
   beforeEach(() => {
-    cy.visit("http://localhost:3000");
+    cy.visit("https://keerthikothakalva1729-me-fe-buildout-xclasscomp-l6lwlzrnn.vercel.app/");
   });
 
   // 1. Initial State Verification

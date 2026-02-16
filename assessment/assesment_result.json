@@ -1,0 +1,9 @@
+{
+    "Test Case 1: Counter App - should display initial count as 0": "TEST_STATUS_FAILURE",
+    "Test Case 2: Counter App - should increment count by 1 on Increment button click": "TEST_STATUS_SKIPPED",
+    "Test Case 3: Counter App - should decrement count by 1 on Decrement button click": "TEST_STATUS_SKIPPED",
+    "Test Case 4: Counter App - should increment count correctly on multiple Increment clicks": "TEST_STATUS_SKIPPED",
+    "Test Case 5: Counter App - should decrement count correctly on multiple Decrement clicks": "TEST_STATUS_SKIPPED",
+    "Test Case 6: Counter App - should correctly update count with alternating Increment and Decrement clicks": "TEST_STATUS_SKIPPED",
+    "Test Case 7: Counter App - should allow count to go below 0": "TEST_STATUS_SKIPPED"
+}
